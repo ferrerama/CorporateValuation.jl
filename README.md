@@ -1,17 +1,18 @@
-# CorporateFinance.jl
+# CorporateValuation.jl
 
-[![docs dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://ferrerama.github.io/CorporateFinance.jl/dev/)
-[![CI](https://github.com/ferrerama/CorporateFinance.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/ferrerama/CorporateFinance.jl/actions/workflows/CI.yml)
-[![codecov](https://codecov.io/gh/ferrerama/CorporateFinance.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/ferrerama/CorporateFinance.jl)
+[![docs dev](https://img.shields.io/badge/docs-dev-blue.svg)](https://ferrerama.github.io/CorporateValuation.jl/dev/)
+[![CI](https://github.com/ferrerama/CorporateValuation.jl/actions/workflows/CI.yml/badge.svg)](https://github.com/ferrerama/CorporateValuation.jl/actions/workflows/CI.yml)
+[![codecov](https://codecov.io/gh/ferrerama/CorporateValuation.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/ferrerama/CorporateValuation.jl)
 [![Aqua QA](https://raw.githubusercontent.com/JuliaTesting/Aqua.jl/master/badge.svg)](https://github.com/JuliaTesting/Aqua.jl)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Julia](https://img.shields.io/badge/Julia-1.10%2B-9558B2?logo=julia)](https://julialang.org)
 
-A Julia package for corporate valuation: from the cost of capital to the equity value of a company.
+A Julia package to value companies, from the cost of capital to the equity value.
+It suits private companies too: with no share price, their beta comes from a comparable listed company (`unlever_beta`, `relever_beta`).
 
-## Scope of CorporateFinance.jl
+## Scope of CorporateValuation.jl
 
-`CorporateFinance.jl` covers the main steps of a corporate valuation:
+`CorporateValuation.jl` covers the main steps of a corporate valuation:
 
 | Step | Functions |
 |---|---|
@@ -28,11 +29,11 @@ This package does not attempt to model market microstructure, portfolio optimiza
 
 ## Installation
 
-CorporateFinance.jl is installed from GitHub. To use the latest release:
+CorporateValuation.jl is installed from GitHub. To use the latest release:
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/ferrerama/CorporateFinance.jl", rev = "v0.1.0")
+Pkg.add(url = "https://github.com/ferrerama/CorporateValuation.jl", rev = "v0.2.0")
 ```
 
 Without `rev`, it follows the development version on `main`.
@@ -42,7 +43,7 @@ Registration in the General registry is planned for a later release.
 ## Quick example
 
 ```julia
-using CorporateFinance
+using CorporateValuation
 
 # --- Beta: unlever a comparable company, relever to the target structure ---
 bu = unlever_beta(beta = 1.3, tax = 0.30, E = 500_000, D = 500_000)
@@ -72,7 +73,7 @@ The package works on its own. Two optional tools take the same valuation further
 
 | Step | Tool | Example |
 |---|---|---|
-| Calculate | CorporateFinance.jl | the one above |
+| Calculate | CorporateValuation.jl | the one above |
 | Explore in Excel (Windows) | [LiveExcel.jl](https://github.com/ferrerama/LiveExcel.jl) | [valuation.jl](https://github.com/ferrerama/LiveExcel.jl/blob/main/examples/valuation.jl) |
 | Present as a PDF, from Markdown | [juliaMd](https://github.com/ferrerama/juliaMd) | [valuation.md](https://github.com/ferrerama/juliaMd/blob/main/example/valuation/valuation.md) |
 | Present as a PDF, from LaTeX | [juliaTex](https://github.com/ferrerama/juliaTex) | [analysis.tex](https://github.com/ferrerama/juliaTex/blob/main/example/analysis.tex) |
@@ -93,4 +94,4 @@ Issues and pull requests are welcome — for example, a bug fix or an improvemen
 
 ## License
 
-CorporateFinance.jl is licensed under the [MIT License](LICENSE).
+CorporateValuation.jl is licensed under the [MIT License](LICENSE).

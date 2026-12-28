@@ -1,12 +1,12 @@
 using Documenter
-using CorporateFinance
+using CorporateValuation
 
 makedocs(;
-    modules = [CorporateFinance],
-    sitename = "CorporateFinance.jl",
+    modules = [CorporateValuation],
+    sitename = "CorporateValuation.jl",
     authors = "Miguel Ferrera",
     format = Documenter.HTML(;
-        canonical = "https://ferrerama.github.io/CorporateFinance.jl/stable/",
+        canonical = "https://ferrerama.github.io/CorporateValuation.jl/stable/",
         prettyurls = get(ENV, "CI", "false") == "true",
     ),
     checkdocs = :exports,
@@ -18,6 +18,6 @@ makedocs(;
 )
 
 deploydocs(;
-    repo = "github.com/ferrerama/CorporateFinance.jl",
+    repo = "github.com/ferrerama/CorporateValuation.jl",
     devbranch = "main",
 )

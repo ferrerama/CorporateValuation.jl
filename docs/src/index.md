@@ -1,7 +1,8 @@
-# CorporateFinance.jl
+# CorporateValuation.jl
 
-A Julia package for corporate valuation: from the cost of capital to the
-equity value of a company.
+A Julia package to value companies, from the cost of capital to the equity value.
+It suits private companies too: with no share price, their beta comes from a
+comparable listed company ([`unlever_beta`](@ref), [`relever_beta`](@ref)).
 
 | Step | Functions |
 |---|---|
@@ -12,7 +13,7 @@ equity value of a company.
 
 ```julia
 using Pkg
-Pkg.add(url = "https://github.com/ferrerama/CorporateFinance.jl")
+Pkg.add(url = "https://github.com/ferrerama/CorporateValuation.jl")
 ```
 
 ## Example: from beta to equity value
@@ -21,7 +22,7 @@ The example below runs when the documentation is built, so the results shown
 are produced by the package itself.
 
 ```@example walkthrough
-using CorporateFinance
+using CorporateValuation
 
 # Beta: unlever a comparable company, relever to the target structure
 bu = unlever_beta(beta = 1.3, tax = 0.30, E = 500_000, D = 500_000)

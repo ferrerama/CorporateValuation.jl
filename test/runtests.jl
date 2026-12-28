@@ -1,10 +1,10 @@
 using Test
-using CorporateFinance
+using CorporateValuation
 using Aqua
 
-@testset "CorporateFinance.jl" begin
+@testset "CorporateValuation.jl" begin
     @testset "Aqua" begin
-        Aqua.test_all(CorporateFinance)
+        Aqua.test_all(CorporateValuation)
     end
 
     include("cost_of_capital.jl")

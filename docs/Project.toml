@@ -1,5 +1,5 @@
 [deps]
-CorporateFinance = "22164a04-0d11-4874-9102-ec58c08b414f"
+CorporateValuation = "3017e934-fd5f-4bf9-ae69-c30b68a9e5f9"
 Documenter = "e30172f5-a6a5-5a46-863b-614d45cd2de4"
 
 [compat]

@@ -1,4 +1,4 @@
-module CorporateFinance
+module CorporateValuation
 
 using Statistics
 
