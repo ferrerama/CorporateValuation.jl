@@ -66,18 +66,31 @@ dcf_sensitivity(fcf; waccs = [0.09, 0.10, 0.11], gs = [0.015, 0.02, 0.025])
 equity = equity_value(ev = r.enterprise_value, debt = 200_000, cash = 30_000)
 ```
 
-## Application: a valuation report in PDF
+## Calculate, explore, present
+
+CorporateFinance.jl does the math and works on its own.
+Two companion tools take the same valuation further; install only what you need:
+
+| Step | Tool | What it adds |
+|---|---|---|
+| **Calculate** | CorporateFinance.jl | Cost of capital, DCF, equity value and sensitivity, in Julia |
+| **Explore** | [LiveExcel.jl](https://github.com/ferrerama/LiveExcel.jl) | Change the assumptions in Excel and see the value update (Windows) |
+| **Present** | [juliaMd](https://github.com/ferrerama/juliaMd) | Write the report in Markdown and get a PDF with the results |
+
+CorporateFinance.jl is MIT licensed. The companion tools are free for noncommercial use only; see the license of each one.
+
+### Explore: a live valuation in Excel
+
+CorporateFinance.jl can also work behind an Excel sheet through [LiveExcel.jl](https://github.com/ferrerama/LiveExcel.jl).
+The [valuation example](https://github.com/ferrerama/LiveExcel.jl/blob/main/examples/valuation.jl) keeps the assumptions in Excel and calls `capm`, `wacc`, `dcf_valuation`, `equity_value` and `dcf_sensitivity` every time one of them changes.
+It needs Windows and Excel; CorporateFinance.jl itself runs on any system.
+
+### Present: a valuation report in PDF
 
 With [juliaMd](https://github.com/ferrerama/juliaMd), the valuation above is a one-page [Markdown document](https://github.com/ferrerama/juliaMd/blob/main/example/valuation/valuation.md) whose code runs when it is turned into a [PDF](https://github.com/ferrerama/juliaMd/blob/main/example/valuation/valuation.pdf).
 
 For full control of the page there is also a LaTeX version, through [juliatex](https://github.com/ferrerama/juliaTex): a longer [report](https://github.com/ferrerama/juliaTex/tree/main/example).
 It covers the cost of capital, the DCF, a valuation bridge and a sensitivity table; see the resulting [PDF](https://github.com/ferrerama/juliaTex/blob/main/example/analysis.pdf) or its [Markdown version](https://github.com/ferrerama/juliaTex/blob/main/example/analysis.md).
-
-## Application: a live valuation in Excel
-
-CorporateFinance.jl can also work behind an Excel sheet through [LiveExcel.jl](https://github.com/ferrerama/LiveExcel.jl).
-The [valuation example](https://github.com/ferrerama/LiveExcel.jl/blob/main/examples/valuation.jl) keeps the assumptions in Excel and calls `capm`, `wacc`, `dcf_valuation`, `equity_value` and `dcf_sensitivity` every time one of them changes.
-It needs Windows and Excel; CorporateFinance.jl itself runs on any system.
 
 ## Running the tests
 
