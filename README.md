@@ -66,9 +66,11 @@ dcf_sensitivity(fcf; waccs = [0.09, 0.10, 0.11], gs = [0.015, 0.02, 0.025])
 equity = equity_value(ev = r.enterprise_value, debt = 200_000, cash = 30_000)
 ```
 
-## Application: a valuation report in LaTeX
+## Application: a valuation report in PDF
 
-An application of CorporateFinance.jl combined with LaTeX through [juliatex](https://github.com/ferrerama/juliaTex): the valuation above written as a [LaTeX report](https://github.com/ferrerama/juliaTex/tree/main/example) whose code runs when the document is compiled.
+With [juliaMd](https://github.com/ferrerama/juliaMd), the valuation above is a one-page [Markdown document](https://github.com/ferrerama/juliaMd/blob/main/example/valuation/valuation.md) whose code runs when it is turned into a [PDF](https://github.com/ferrerama/juliaMd/blob/main/example/valuation/valuation.pdf).
+
+For full control of the page there is also a LaTeX version, through [juliatex](https://github.com/ferrerama/juliaTex): a longer [report](https://github.com/ferrerama/juliaTex/tree/main/example).
 It covers the cost of capital, the DCF, a valuation bridge and a sensitivity table; see the resulting [PDF](https://github.com/ferrerama/juliaTex/blob/main/example/analysis.pdf) or its [Markdown version](https://github.com/ferrerama/juliaTex/blob/main/example/analysis.md).
 
 ## Application: a live valuation in Excel
