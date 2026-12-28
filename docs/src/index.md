@@ -56,6 +56,7 @@ equity_value(ev = r.enterprise_value, debt = 200_000, cash = 30_000)
 
 ## Applications
 
+- [A valuation report in Markdown](https://github.com/ferrerama/juliaMd/blob/main/example/valuation/valuation.md), turned into a PDF with juliaMd.
 - [A valuation report in LaTeX](https://github.com/ferrerama/juliaTex/tree/main/example), with juliatex.
 - [A live valuation in Excel](https://ferrerama.github.io/LiveExcel.jl/dev/examples/), with LiveExcel.jl.
 
